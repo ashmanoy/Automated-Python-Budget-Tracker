@@ -1,12 +1,12 @@
 import openpyxl
 from openpyxl import load_workbook
 
-wb = load_workbook("BRAIN_B_SHEET.xlsx")
+wb = load_workbook("BRAIN_B_SHEET.xlsx", data_only=True)
 sheet = wb["Main"] #opens the main sheet
 
 user_choice = ""
 
-while user_choice != 6:
+while user_choice != 6: #Continues loop until user has chosen 6 in the menu
 
     # Categories
 
@@ -37,7 +37,6 @@ while user_choice != 6:
                 other_expense = input("Expense amount >> ")
                 if other_expense.strip() == "":
                     print("Please input the amount of expense")
-
 
     def category_gas():
         gas_source = ""
@@ -129,18 +128,17 @@ while user_choice != 6:
         other_source = input("Source >> ")
         print(other_source)
 
+    #Total of all categories
+    print("\n\n\n\n\n")
+    print("Running Total: \n")
+    print("Other: ", sheet["B2"].value)
+    print("Gas: ", sheet["B3"].value)
+    print("School Needs: ", sheet["B4"].value)
+    print("Gym: ", sheet["B5"].value)
+    print("Savings Deposit: ", sheet["B6"].value)
+
     #User choice menu
-
-    BANNER = r'''
-      _._     _,-'""`-._
-     (,-.`._,'(       |\`-/|
-         `-.-' \ )-`( , o o)    BRAIN-B Budget Tracker
-               `-    \`_`"'-    Programmed by Ash
-        '''
-
-    print("\n\n\n" + BANNER)
-
-    user_choice = int(input("\n\nCategories:\n\n1. Other\n2. Gas\n3. School Needs\n4. Gym\n5. Savings Deposit\n6. Exit Program\n\n>>> "))
+    user_choice = int(input("\nCategories:\n\n1. Other\n2. Gas\n3. School Needs\n4. Gym\n5. Savings Deposit\n6. Exit Program\n\n>>> "))
 
     if user_choice == 1:
         category_other()
@@ -152,6 +150,9 @@ while user_choice != 6:
         category_gym()
     elif user_choice == 5:
         category_savings_deposit()
+    elif user_choice == 6:
+        print("Program ended succesfully")
+        break
 
 
 
