@@ -10,6 +10,7 @@ while user_choice != 6: #Continues loop until user has chosen 6 in the menu
 
     # Categories
 
+    #Other
     def category_other():
         other_source = "" 
         while other_source.strip() == "":
@@ -17,27 +18,30 @@ while user_choice != 6: #Continues loop until user has chosen 6 in the menu
             if other_source.strip() == "":
                 print("Source cannot be blank. Please type something.")
 
-        user_choice_other_income_or_source = ""
-        while user_choice_other_income_or_source not in ("1", "2"):
-            user_choice_other_income_or_source = input(
+        while True:
+            user_choice_other_income_or_expense = input(
                 f"\n\n\n\n\nCurrent Source: {other_source} \n\n1. Income\n2. Expense\n\n>>"
             ).strip()
-            if user_choice_other_income_or_source not in ("1", "2"):
-                print("Please type 1 for Income or 2 for Expense")
+            if user_choice_other_income_or_expense in ("1", "2"):
+                break
+            print("Please type 1 for Income or 2 for Expense")
 
-        if user_choice_other_income_or_source == "1":
-            other_income = ""
-            while other_income.strip() == "":
-                other_income = input("Income amount >> ")
-                if other_income.strip() == "":
-                    print("Please input the amount of income")
-        elif user_choice_other_income_or_source == "2":
-            other_expense = ""
-            while other_expense.strip() == "":
-                other_expense = input("Expense amount >> ")
-                if other_expense.strip() == "":
-                    print("Please input the amount of expense")
-
+        if user_choice_other_income_or_expense == "1":
+            while True:
+                try:
+                    other_income = float(input("Income amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for income.")
+            print(other_source, other_income)
+        elif user_choice_other_income_or_expense == "2":
+            while True:
+                try:
+                    other_expense = float(input("Expense amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for expense.")
+                    
     def category_gas():
         gas_source = ""
         while gas_source.strip() == "":
@@ -45,26 +49,28 @@ while user_choice != 6: #Continues loop until user has chosen 6 in the menu
             if gas_source.strip() == "":
                 print("Source cannot be blank. Please type something.")
 
-        user_choice_gas_income_or_expense = ""
-        while user_choice_gas_income_or_expense not in ("1", "2"):
+        while True:
             user_choice_gas_income_or_expense = input(
                 f"\n\n\n\n\nCurrent Source: {gas_source} \n\n1. Income\n2. Expense\n\n>>"
             ).strip()
-            if user_choice_gas_income_or_expense not in ("1", "2"):
-                print("Please type 1 for Income or 2 for Expense")
+            if user_choice_gas_income_or_expense in ("1", "2"):
+                break
+            print("Please type 1 for Income or 2 for Expense")
 
         if user_choice_gas_income_or_expense == "1":
-            gas_income = ""
-            while gas_income.strip() == "":
-                gas_income = input("Income amount >> ")
-                if gas_income.strip() == "":
-                    print("Please input the amount of income")
+            while True:
+                try:
+                    gas_income = float(input("Income amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for income.")
         elif user_choice_gas_income_or_expense == "2":
-            gas_expense = ""
-            while gas_expense.strip() == "":
-                gas_expense = input("Expense amount >> ")
-                if gas_expense.strip() == "":
-                    print("Please input the amount of expense")
+            while True:
+                try:
+                    gas_expense = float(input("Expense amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for expense.")
 
 
     def category_school_needs():
@@ -74,26 +80,28 @@ while user_choice != 6: #Continues loop until user has chosen 6 in the menu
             if school_source.strip() == "":
                 print("Source cannot be blank. Please type something.")
 
-        user_choice_school_income_or_expense = ""
-        while user_choice_school_income_or_expense not in ("1", "2"):
+        while True:
             user_choice_school_income_or_expense = input(
                 f"\n\n\n\n\nCurrent Source: {school_source} \n\n1. Income\n2. Expense\n\n>>"
             ).strip()
-            if user_choice_school_income_or_expense not in ("1", "2"):
-                print("Please type 1 for Income or 2 for Expense")
+            if user_choice_school_income_or_expense in ("1", "2"):
+                break
+            print("Please type 1 for Income or 2 for Expense")
 
         if user_choice_school_income_or_expense == "1":
-            school_income = ""
-            while school_income.strip() == "":
-                school_income = input("Income amount >> ")
-                if school_income.strip() == "":
-                    print("Please input the amount of income")
+            while True:
+                try:
+                    school_income = float(input("Income amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for income.")
         elif user_choice_school_income_or_expense == "2":
-            school_expense = ""
-            while school_expense.strip() == "":
-                school_expense = input("Expense amount >> ")
-                if school_expense.strip() == "":
-                    print("Please input the amount of expense")
+            while True:
+                try:
+                    school_expense = float(input("Expense amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for expense.")
 
 
     def category_gym():
@@ -103,26 +111,28 @@ while user_choice != 6: #Continues loop until user has chosen 6 in the menu
             if gym_source.strip() == "":
                 print("Source cannot be blank. Please type something.")
 
-        user_choice_gym_income_or_expense = ""
-        while user_choice_gym_income_or_expense not in ("1", "2"):
+        while True:
             user_choice_gym_income_or_expense = input(
                 f"\n\n\n\n\nCurrent Source: {gym_source} \n\n1. Income\n2. Expense\n\n>>"
             ).strip()
-            if user_choice_gym_income_or_expense not in ("1", "2"):
-                print("Please type 1 for Income or 2 for Expense")
+            if user_choice_gym_income_or_expense in ("1", "2"):
+                break
+            print("Please type 1 for Income or 2 for Expense")
 
         if user_choice_gym_income_or_expense == "1":
-            gym_income = ""
-            while gym_income.strip() == "":
-                gym_income = input("Income amount >> ")
-                if gym_income.strip() == "":
-                    print("Please input the amount of income")
+            while True:
+                try:
+                    gym_income = float(input("Income amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for income.")
         elif user_choice_gym_income_or_expense == "2":
-            gym_expense = ""
-            while gym_expense.strip() == "":
-                gym_expense = input("Expense amount >> ")
-                if gym_expense.strip() == "":
-                    print("Please input the amount of expense")
+            while True:
+                try:
+                    gym_expense = float(input("Expense amount >> "))
+                    break
+                except ValueError:
+                    print("Please input a valid number for expense.")
 
     def category_savings_deposit():
         other_source = input("Source >> ")
@@ -136,6 +146,7 @@ while user_choice != 6: #Continues loop until user has chosen 6 in the menu
     print("School Needs: ", sheet["B4"].value)
     print("Gym: ", sheet["B5"].value)
     print("Savings Deposit: ", sheet["B6"].value)
+    print("Total: ", sheet["B7"].value)
 
     #User choice menu
     user_choice = int(input("\nCategories:\n\n1. Other\n2. Gas\n3. School Needs\n4. Gym\n5. Savings Deposit\n6. Exit Program\n\n>>> "))
