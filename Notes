@@ -1,1 +1,45 @@
-strip() removes whitespaces in user input
+#Categories and their variables
+
+category_other():
+  - other_source
+  - user_choice_other_income_or_expense
+  - other_income
+  - other_expense
+
+category_gas():
+  - gas_source
+  - user_choice_gas_income_or_expense
+  - gas_income
+  - gas_expense
+
+category_school_needs():
+  - school_source
+  - user_choice_school_income_or_expense
+  - school_income
+  - school_expense
+
+category_gym():
+  - gym_source
+  - user_choice_gym_income_or_expense
+  - gym_income
+  - gym_expense
+
+  #personal notes
+  - Learned a bit about prompting to AI
+  - Trying to learn Git
+  - Understanding Python code furthermore
+  - Input and error checking system done
+  - input() returns text; validate menu choices before converting them to integers
+  - Category functions validate nonblank sources, accept only 1 or 2 for income/expense, and convert amounts to floats
+  - Other, Gas, School Needs, and Gym return dictionaries with source, transaction_type, and amount
+  - transaction_type is "income" or "expense"; amount is the corresponding float value
+  - Capture a category function's return value before passing it to spreadsheet-editing code
+  - Keep spreadsheet editing in one shared function; keep category-specific input in each category function
+  - datetime is imported; datetime.date.today() can provide the current date for a spreadsheet entry
+  - Savings Deposit is not included in the return dictionaries yet
+  - Changes have not been pushed to GitHub
+
+  #spreadsheet_inputter
+  - Depending on what category the user has chosen, call the category function
+  - Extract data from these variables: other_source, other_income, other_expense
+  - Check column or single cells if filled. If theyre filled, go down a column
