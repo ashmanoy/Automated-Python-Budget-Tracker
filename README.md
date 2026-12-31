@@ -1,4 +1,4 @@
-# BRAIN-B: Personal Finance Tracker
+# BRAIN-B: Automated Python Budget Tracker
 
 A command-line program written in Python that records your income, expenses, and savings in an Excel workbook.
 
