@@ -43,3 +43,9 @@ category_gym():
   - Depending on what category the user has chosen, call the category function
   - Extract data from these variables: other_source, other_income, other_expense
   - Check column or single cells if filled. If theyre filled, go down a column
+
+
+  #spreadsheet_inputter
+  - Depending on what category the user has chosen, call the category function
+  - Extract data from these variables: other_source, other_income, other_expense
+  - Check column or single cells if filled. If theyre filled, go down a column
